@@ -2,9 +2,9 @@
 
 ![Clakka](png/logo-man-and-machine.png)
 
-Clakka is half man, half machine, and proud of both halves. Put him on anything you made with the help of AI, so that nobody has to guess and nobody has to apologize.
+Clakka is half man, half machine, and proud of both halves. Put him on anything you made with AI help, so nobody has to guess, and nobody has to apologize.
 
-Clakka says that AI was used. He doesn't say that the result is good, checked or correct. That part is still on you.
+Clakka says that AI was used. He doesn't say that the result is good, checked, or correct. That part is still on you.
 
 ## Badges
 
@@ -19,6 +19,7 @@ To use one in your own README, copy the file into your project and add:
 ```markdown
 ![Made with AI and proud of it](made-with-ai-light.svg)
 ```
+
 Alternatively, use the following link:
 
 [![Hell yeah, we used AI here](https://raw.githubusercontent.com/ikokkari/Clakka/HEAD/badges/hell-yeah-light.svg)](https://github.com/ikokkari/Clakka)
@@ -29,7 +30,7 @@ Alternatively, use the following link:
 |---|---|---|---|---|---|---|
 | ![proud](svg/clakka-proud.svg) | ![puzzled](svg/clakka-puzzled.svg) | ![smug](svg/clakka-smug.svg) | ![shocked](svg/clakka-shocked.svg) | ![eureka](svg/clakka-eureka.svg) | ![grumpy](svg/clakka-grumpy.svg) | ![delighted](svg/clakka-delighted.svg) |
 
-Every mood comes as an SVG in `svg/` and as a 1024 pixel wide transparent PNG in `png/`.
+Every mood comes as an SVG in `svg/` and as a 1024-pixel-wide transparent PNG in `png/`.
 
 ## Draw him yourself
 
@@ -44,7 +45,7 @@ with open("clakka.svg", "w") as f:
 
 ## Who made this
 
-Ilkka Kokkarinen had the ideas and Claude drew the pictures, originally for the slides of an introductory AI course.
+Ilkka Kokkarinen had the ideas, and Claude drew the pictures, originally for the slides of an introductory AI course.
 
 ## License
 

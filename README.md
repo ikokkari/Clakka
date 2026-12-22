@@ -2,7 +2,7 @@
 
 ![Clakka](png/logo-man-and-machine.png)
 
-Clakka is half man, half machine, and proud of both halves. Put him on anything you made with AI help, so nobody has to guess, and nobody has to apologize.
+Clakka is half man, half machine, and proud of both halves. Put him on anything you made with AI help, so nobody has to guess, and nobody has to apologize. The name is a portmanteau of Claude + Ilkka, the machine and the man who made him.
 
 Clakka says that AI was used. He doesn't say that the result is good, checked, or correct. That part is still on you.
 

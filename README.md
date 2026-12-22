@@ -19,6 +19,9 @@ To use one in your own README, copy the file into your project and add:
 ```markdown
 ![Made with AI and proud of it](made-with-ai-light.svg)
 ```
+Alternatively, use the following link:
+
+[![Hell yeah, we used AI here](https://raw.githubusercontent.com/ikokkari/Clakka/HEAD/badges/hell-yeah-light.svg)](https://github.com/ikokkari/Clakka)
 
 ## Moods
 
